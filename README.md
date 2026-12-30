@@ -1,8 +1,8 @@
 # Pebblecarve — Sunlit Nordic Granite Curling
 
-[![Bounty](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![Rank](https://make.fun/badge/NaufalDzz/curlwright-curling-20261228/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
-[![Reward](https://make.fun/badge/NaufalDzz/curlwright-curling-20261228/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/NaufalDzz/curlwright-curling-20261228/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/NaufalDzz/curlwright-curling-20261228/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard)
 
 **Core Rule:** *"Sweep melts a live track — every broom stroke bends the next stone's line."*
 
